@@ -2,7 +2,11 @@
 
 [![npm version](https://badge.fury.io/js/react-native-android-statusbar.svg)](https://badge.fury.io/js/react-native-android-statusbar)
 
-A react native android module to control the android statusbar.
+A React Native module to control the Android status bar: set its color, hide it and show it.
+
+**Status.** Finished and stable at version 0.1.3. React Native now ships its own `StatusBar` component, which is the right choice for new apps. This module stays for apps that already use it.
+
+143 stars, 26 forks, and still installed about 1,000 times a year from npm.
 
 ## Setup
 
